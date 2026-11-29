@@ -87,7 +87,6 @@
     END CATCH
     END;
     GO
-  ```
   
   * Функция (Function).
   
@@ -113,7 +112,6 @@
     RETURN @KDRatio;
   END;
   GO
-  ```
   
   * Тригер (Trigger).
   ```sql
@@ -140,7 +138,7 @@
     END
   END;
   GO
-```
+  
 * Data Warehouse модел – UML Database Notation.
   [Data Warehouse](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload)
   ![Снимка](Screenshot%202026-11-29%20142957.png)
