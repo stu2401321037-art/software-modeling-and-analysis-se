@@ -112,6 +112,7 @@
     RETURN @KDRatio;
   END;
   GO
+  ```
   
   * Тригер (Trigger).
   ```sql
