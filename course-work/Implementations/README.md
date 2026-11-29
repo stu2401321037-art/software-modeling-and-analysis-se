@@ -27,15 +27,15 @@
 ## 4. Съдържание на проекта
 
 * Концептуален модел – Chen's Database Notation.
-  *[draw.io]([https://app.diagrams.net/#G1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE#%7B%22pageId%22%3A%22nVpz_q2qiR1XrNmTA4TO%22%7D](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload))
+  *[Chen]([https://app.diagrams.net/#G1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE#%7B%22pageId%22%3A%22nVpz_q2qiR1XrNmTA4TO%22%7D](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload)
 * Логически модел – Crow's Foot Database Notation.
-  *[draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload) 
+  *[Crow's Foot](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload) 
 * Релационна база данни с примерни данни.
   * Съхранена процедура (Stored Procedure).
   * Функция (Function).
   * Тригер (Trigger).
 * Data Warehouse модел – UML Database Notation.
-  *[draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload) 
+  *[Data Warehouse](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload) 
 * Power BI доклад с аналитични визуализации.
 
 ## 5. Инструкции за инсталация и стартиране
