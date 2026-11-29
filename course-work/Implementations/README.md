@@ -42,12 +42,11 @@
     @MapWinnerID INT,
     @NewMatchScore VARCHAR(30),
     @IsMatchFinished BIT = 0
-AS
-BEGIN
+    AS
+    BEGIN
     SET NOCOUNT ON;
     BEGIN TRY
         BEGIN TRANSACTION;
-
         IF NOT EXISTS (
             SELECT 1 
             FROM [Match] 
@@ -69,7 +68,6 @@ BEGIN
             INSERT INTO MatchMap (MatchID, MapID, MapWinnerID)
             VALUES (@MatchID, @MapID, @MapWinnerID);
         END
-
         UPDATE [Match]
         SET 
             Score = @NewMatchScore,
@@ -86,15 +84,15 @@ BEGIN
         DECLARE @ErrMsg NVARCHAR(4000) = ERROR_MESSAGE();
         RAISERROR(@ErrMsg, 16, 1);
     END CATCH
-END;
-GO
+  END;
+  GO
     ```
   * Функция (Function).
     ```sql
     CREATE FUNCTION dbo.fn_GetPlayerKDRatio (@PlayerID INT)
-RETURNS DECIMAL(5, 2)
-AS
-BEGIN
+  RETURNS DECIMAL(5, 2)
+  AS
+  BEGIN
     DECLARE @TotalKills INT;
     DECLARE @TotalDeaths INT;
     DECLARE @KDRatio DECIMAL(5, 2);
@@ -110,16 +108,16 @@ BEGIN
     ELSE
         SET @KDRatio = CAST(@TotalKills AS DECIMAL(10, 2)) / @TotalDeaths;
     RETURN @KDRatio;
-END;
-GO
+  END;
+  GO
   ```
   * Тригер (Trigger).
   ```sql
-CREATE TRIGGER trg_AddVRSPointsOnTournamentComplete
-ON Tournament
-AFTER UPDATE
-AS
-BEGIN
+  CREATE TRIGGER trg_AddVRSPointsOnTournamentComplete
+  ON Tournament
+  AFTER UPDATE
+  AS
+  BEGIN
     SET NOCOUNT ON;
 
     IF UPDATE(Status)
@@ -136,8 +134,8 @@ BEGIN
         WHERE i.Status = 'Completed' 
           AND ISNULL(d.Status, '') <> 'Completed';
     END
-END;
-GO
+  END;
+  GO
 ```
 * Data Warehouse модел – UML Database Notation.
   [Data Warehouse](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload)
