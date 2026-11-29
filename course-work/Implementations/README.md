@@ -33,6 +33,7 @@
   [Линк](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload)
   ![Снимка](Screenshot%202026-11-29%20142941.png) 
 * Релационна база данни с примерни данни.
+  *[Линк](Hltv.sql) 
   * Съхранена процедура (Stored Procedure).
   * Функция (Function).
   * Тригер (Trigger).
