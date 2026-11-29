@@ -87,6 +87,7 @@
     END CATCH
     END;
     GO
+  ```
   
   * Функция (Function).
   
@@ -112,7 +113,7 @@
     RETURN @KDRatio;
   END;
   GO
-  ```
+```
   
   * Тригер (Trigger).
   ```sql
