@@ -26,21 +26,15 @@
 
 ## 4. Съдържание на проекта
 
-- **Концептуален модел – Chen's Database Notation.**
-
-  [Линк](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload)
+- **Концептуален модел – Chen's Database Notation.**[Линк](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload)
 
   ![Снимка](Screenshot%202026-11-29%20142928.png)
 
-- **Логически модел – Crow's Foot Database Notation.**
-
-  [Линк](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload)
+- **Логически модел – Crow's Foot Database Notation.**[Линк](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload)
 
   ![Снимка](Screenshot%202026-11-29%20142941.png)
 
-- **Релационна база данни с примерни данни.**
-
-  [Линк](HLTV.sql)
+- **Релационна база данни с примерни данни.**[Линк](HLTV.sql)
 
 - **Съхранена процедура (Stored Procedure).**
 
@@ -164,9 +158,7 @@ END;
 GO
 ```
 
-- **Data Warehouse модел – UML Database Notation.**
-
-  [Data Warehouse](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload)
+- **Data Warehouse модел – UML Database Notation.**[Data Warehouse](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=HLTV_Data_Warehouse.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1jdXWVYsocwte7-OR-GFl5vAizvoXj-TI%26export%3Ddownload)
 
   ![Снимка](Screenshot%202026-11-29%20142957.png)
 
