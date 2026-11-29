@@ -27,7 +27,7 @@
 ## 4. Съдържание на проекта
 
 * Концептуален модел – Chen's Database Notation.
-  *[Chen]([https://app.diagrams.net/#G1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE#%7B%22pageId%22%3A%22nVpz_q2qiR1XrNmTA4TO%22%7D](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload)
+  *[Chen](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ChenDiagram.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1Ool182qqIRlYEuwt-E-eoiuQDXr_uSlE%26export%3Ddownload)
 * Логически модел – Crow's Foot Database Notation.
   *[Crow's Foot](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=CrowFoot.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1sxd1iBBpdWna7XOXmJ81Z2oih_sYIeTz%26export%3Ddownload) 
 * Релационна база данни с примерни данни.
