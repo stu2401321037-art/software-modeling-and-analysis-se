@@ -35,6 +35,7 @@
 * Релационна база данни с примерни данни.
   *[Линк](HLTV.sql) 
   * Съхранена процедура (Stored Procedure).
+    
     ```sql
     CREATE PROCEDURE dbo.sp_RecordMatchMapResult
     @MatchID INT,
@@ -84,12 +85,13 @@
         DECLARE @ErrMsg NVARCHAR(4000) = ERROR_MESSAGE();
         RAISERROR(@ErrMsg, 16, 1);
     END CATCH
-  END;
-  GO
+    END;
+    GO
   ```
   
   * Функция (Function).
-    ```sql
+  
+  ```sql
     CREATE FUNCTION dbo.fn_GetPlayerKDRatio (@PlayerID INT)
   RETURNS DECIMAL(5, 2)
   AS
