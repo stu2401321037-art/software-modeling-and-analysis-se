@@ -86,7 +86,8 @@
     END CATCH
   END;
   GO
-    ```
+  ```
+  
   * Функция (Function).
     ```sql
     CREATE FUNCTION dbo.fn_GetPlayerKDRatio (@PlayerID INT)
@@ -111,6 +112,7 @@
   END;
   GO
   ```
+  
   * Тригер (Trigger).
   ```sql
   CREATE TRIGGER trg_AddVRSPointsOnTournamentComplete
